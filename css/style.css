@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+}
+/*index*/
+.navbar {
+    background-color: #fffaf3;
+    border: 1px solid #e6c97a;
+    border-radius: 10px;
+    padding: 10px 20px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+}
+.navbar .nav-link {
+    color: #2f2f2f;
+    font-weight: 500;
+    padding: 8px 15px;
+    transition: all 0.3s ease;
+}
+
+.navbar :hover{
+    background-color: #9fbcae;
+    color: #232222;
+    border-radius: 6px;
+
+}
+style .col-md-3{
+    border: outset rgb(185, 132, 19) 8px;
+    border-radius: 5%;
+}
+.collection-card {
+    border: 2px solid #d4af37;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+
+.collection-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.collection-img {
+    height: 220px;
+    object-fit: cover;
+    border-bottom: 1px solid #ddd;
+}
+.vimap{
+    display: flex;
+    height: 301px;
+    width: 100%;
+}
+.ratio{
+    width: 50%;
+    height: 340px;
+}
+.control{
+    width: 100%;
+    height: 300px;
+    padding: 3px;
+    border:solid 3px #2f2f2f;
+}
+.map{
+    width: 50%;
+    height: 300px;
+    border:solid 3px #2f2f2f;
+}
+.map1{
+    height: 295px;
+    width: 100%;
+    padding:3px;
+}
+
